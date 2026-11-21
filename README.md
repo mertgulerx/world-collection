@@ -24,6 +24,22 @@ The project works via **Python SDF asset generation**. Which allows **math calcu
 
 The worlds are plain SDF files with no robot inside, so they work with any robot and stack. They were made for the [exploration benchmark](https://github.com/mertgulerx/autonomous-exploration-demo-benchmark) of [frontier_exploration_ros2](https://github.com/mertgulerx/frontier_exploration_ros2), but nothing in them depends on it.
 
+If you use this repository in your research or academic publications, please consider citing it using the BibTeX entry below. Your citation helps support the continued development and maintenance of this project. 
+
+Citation metadata is available in [CITATION.cff](CITATION.cff). You can also use GitHub's **Cite this repository** feature to obtain a formatted citation.
+
+```bibtex
+@misc{guler2026worldcollection,
+  author    = {G{\"u}ler, Mert},
+  title     = {{World Collection}: Simulation Worlds for Evaluating Robot Exploration and Navigation},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.23460686},
+  url       = {https://github.com/mertgulerx/world-collection}
+}
+```
+
 ## Contents
 
 - [Picking a world](#picking-a-world)
